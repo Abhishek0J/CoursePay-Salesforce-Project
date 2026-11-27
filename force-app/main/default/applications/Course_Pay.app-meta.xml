@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#0070D2</headerColor>
+        <shouldOverrideOrgTheme>true</shouldOverrideOrgTheme>
+    </brand>
+    <description>CoursePay is a Salesforce-based application that manages course catalog records, student enrollment requests, and payment records. The intended user journey is: an administrator or student-support user creates an Enrollment record, selects a Course, start</description>
+    <formFactors>Small</formFactors>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <isOmniPinnedViewEnabled>false</isOmniPinnedViewEnabled>
+    <label>Course Pay</label>
+    <navType>Standard</navType>
+    <tabs>Smarty_Pay_Page</tabs>
+    <tabs>Payment__c</tabs>
+    <tabs>Course__c</tabs>
+    <tabs>Enrollment__c</tabs>
+    <uiType>Lightning</uiType>
+    <utilityBar>Smart_Pay_UtilityBar</utilityBar>
+</CustomApplication>
